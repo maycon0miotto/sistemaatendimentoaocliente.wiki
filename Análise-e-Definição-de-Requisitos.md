@@ -1,0 +1,33 @@
+# Diagrama de casos de uso:
+
+Casos de Uso:
+
+Acessar Sistema
+O usuário fornece suas credenciais.
+Adicionar
+O usuário fornece informações sobre uma dúvida, problema técnico ou reclamação.
+Pesquisar
+O usuário seleciona um tipo de registro para pesquisar.
+Encerrar
+O usuário encerra o sistema.
+Cenário Principal:
+
+O usuário acessa o sistema.
+O sistema autentica o usuário.
+O usuário seleciona uma opção.
+O sistema executa a funcionalidade correspondente à opção selecionada.
+O usuário encerra o sistema.
+Cenários Alternativos:
+
+Acessar Sistema
+
+O usuário não fornece suas credenciais.
+O sistema solicita as credenciais do usuário.
+Adicionar
+
+O usuário não fornece informações suficientes.
+O sistema exibe uma mensagem de erro.
+Pesquisar
+
+Não há registros do tipo selecionado.
+O sistema exibe uma mensagem de aviso.
