@@ -8,15 +8,20 @@ Desenvolver um programa de atendimento ao cliente que atenda às necessidades do
 
  Clientes de todos os tamanhos e setores.
 
-Canais de atendimento: Telefone, e-mail, chat online e redes sociais.
+#Canais de atendimento
 
-Processos de atendimento: Claras e concisos, com foco na resolução rápida e eficaz dos problemas.
+ Telefone, e-mail, chat online e redes sociais.
 
-Recursos humanos: Funcionários treinados para fornecer atendimento ao cliente de alta qualidade.
+# Processos de atendimento
+Claras e concisos, com foco na resolução rápida e eficaz dos problemas.
 
-Medições de desempenho: Índice de satisfação do cliente, tempo de resposta e taxa de solução de problemas.
+# Recursos humanos
+Funcionários treinados para fornecer atendimento ao cliente de alta qualidade.
 
-Benefícios:
+# Medições de desempenho
+Índice de satisfação do cliente, tempo de resposta e taxa de solução de problemas.
+
+# Benefícios
 
 Melhora da satisfação do cliente
 Redução do custo de suporte ao cliente
