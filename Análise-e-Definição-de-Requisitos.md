@@ -22,14 +22,19 @@ Cenários Alternativos:
 Acessar Sistema
 
 O usuário não fornece suas credenciais.
+
 O sistema solicita as credenciais do usuário.
+
 Adicionar
 
 O usuário não fornece informações suficientes.
+
 O sistema exibe uma mensagem de erro.
+
 Pesquisar
 
 Não há registros do tipo selecionado.
+
 O sistema exibe uma mensagem de aviso.
 
 # Diagrama de Classes
