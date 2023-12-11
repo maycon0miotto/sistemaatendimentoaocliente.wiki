@@ -33,5 +33,5 @@ O sistema exibe uma mensagem de aviso.
 
 # Diagrama de Classes:
 
-<https://ibb.co/9bPkXFJ>
+![Texto Alternativo](https://ibb.co/9bPkXFJ)
 
