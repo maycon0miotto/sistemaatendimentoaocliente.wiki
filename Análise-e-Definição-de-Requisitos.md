@@ -1,6 +1,5 @@
 # Diagrama de casos de uso:
 
-Casos de Uso:
 
 Acessar Sistema
 O usuário fornece suas credenciais.
@@ -31,3 +30,8 @@ Pesquisar
 
 Não há registros do tipo selecionado.
 O sistema exibe uma mensagem de aviso.
+
+# Diagrama de Classes:
+
+<https://ibb.co/9bPkXFJ>
+
