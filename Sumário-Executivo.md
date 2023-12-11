@@ -25,12 +25,12 @@ Melhora da satisfação do cliente
 Redução do custo de suporte ao cliente
 Aumento da reputação da empresa
 
-# Recomendações:
+# Recomendações
 
 Criar um portal de atendimento ao cliente que seja fácil de usar e navegar.
 Oferecer treinamento para a equipe de atendimento ao cliente sobre como lidar com dúvidas e reclamações.
 Realizar pesquisas de satisfação com os clientes para obter feedback sobre o atendimento ao cliente.
-# Conclusão:
+# Conclusão
 
 Um programa de atendimento ao cliente eficaz é essencial para qualquer empresa que deseja se destacar no mercado. Um programa bem projetado pode ajudar as empresas a resolver problemas de clientes de forma rápida e eficiente, coletar feedback dos clientes e aprimorar a eficiência dos processos de atendimento.
 
