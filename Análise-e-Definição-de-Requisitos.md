@@ -32,6 +32,6 @@ Não há registros do tipo selecionado.
 O sistema exibe uma mensagem de aviso.
 
 # Diagrama de Classes:
+<img src="https://ibb.co/9bPkXFJ" alt="Logo da Minha Empresa">
 
-![Texto Alternativo](https://ibb.co/9bPkXFJ)
 
