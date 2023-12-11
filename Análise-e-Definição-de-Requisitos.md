@@ -1,4 +1,4 @@
-# Diagrama de casos de uso:
+# Diagrama de casos de uso
 
 
 Acessar Sistema
@@ -16,6 +16,7 @@ O sistema autentica o usuário.
 O usuário seleciona uma opção.
 O sistema executa a funcionalidade correspondente à opção selecionada.
 O usuário encerra o sistema.
+
 Cenários Alternativos:
 
 Acessar Sistema
@@ -31,7 +32,7 @@ Pesquisar
 Não há registros do tipo selecionado.
 O sistema exibe uma mensagem de aviso.
 
-# Diagrama de Classes:
+# Diagrama de Classes
 <img src="https://i.ibb.co/K2npZMY/KnIns.jpg" alt="Logo da Minha Empresa">
 
 
