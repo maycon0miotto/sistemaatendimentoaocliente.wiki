@@ -1,7 +1,5 @@
 # Sumário Executivo: Software SACCLIENTE
 
-# Objetivo
-
 Desenvolver um programa de atendimento ao cliente que atenda às necessidades dos clientes com dúvidas, problemas técnicos e reclamações.
 
 # Público-alvo
